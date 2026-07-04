@@ -21,12 +21,12 @@
 
 | # | Certificación / Certification | Institución | Año | Documento |
 |---|-------------------------------|-------------|-----|-----------|
-| 01 | Elementos de Seguridad en Redes de Computadoras | Segurmatica | 2025 | [📄 Ver](./certs/01-seguridad-redes.pdf) |
-| 02 | Metodología para la Gestión de la Seguridad Informática | Segurmatica | 2025 | [📄 Ver](./certs/02-gestion-seguridad.pdf) |
-| 03 | Auditoría de Seguridad Informática | Segurmatica | 2025 | [📄 Ver](./certs/03-auditoria-seguridad.pdf) |
-| 04 | Seguridad en la Gestión de los Servicios Telemáticos | Segurmatica | 2025 | [📄 Ver](./certs/04-servicios-telematicos.pdf) |
-| 05 | Seguridad Informática para Directivos | Segurmatica | 2025 | [📄 Ver](./certs/05-seguridad-directivos.pdf) |
-| 06 | Hacking No Ético e Ingeniería Social | Segurmatica | 2025 | [📄 Ver](./certs/06-hacking-ingenieria-social.pdf) |
+| 01 | Elementos de Seguridad en Redes de Computadoras | Segurmatica | 2025 | [📄 Ver](01-seguridad-redes.pdf) |
+| 02 | Metodología para la Gestión de la Seguridad Informática | Segurmatica | 2025 | [📄 Ver](02-gestion-seguridad.pdf) |
+| 03 | Auditoría de Seguridad Informática | Segurmatica | 2025 | [📄 Ver](03-auditoria-seguridad.pdf) |
+| 04 | Seguridad en la Gestión de los Servicios Telemáticos | Segurmatica | 2025 | [📄 Ver](04-servicios-telematicos.pdf) |
+| 05 | Seguridad Informática para Directivos | Segurmatica | 2025 | [📄 Ver](05-seguridad-directivos.pdf) |
+| 06 | Hacking No Ético e Ingeniería Social | Segurmatica | 2025 | [📄 Ver](06-hacking-ingenieria-social.pdf) |
 
 ---
 
